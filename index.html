@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#2D4C50">
-<meta name="description" content="The Feast of Our Lady of Guadalupe at Our Lady of Guadalupe Catholic Church, Helotes, Saturday, December 12, 2026. Novena, vigil, Mañanitas, Masses, the pilgrimage to the Shrine, and the evening fiesta. Bilingual program. Work in progress: details not final.">
+<meta name="description" content="The Feast of Our Lady of Guadalupe at Our Lady of Guadalupe Catholic Church, Helotes, Saturday, December 12, 2026. Novena, vigil, Mañanitas, Masses, the pilgrimage to the Shrine, and the evening fiesta. Bilingual program.">
 <title>Feast of Our Lady of Guadalupe · OLG Helotes · December 12, 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,11 +37,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 .skip:focus{top:12px}
 
 /* Work-in-progress banner */
-.wip{background:var(--gold);color:var(--mantle-3);font-size:14px;line-height:1.45}
-.wip .wrap{display:flex;gap:14px;align-items:center;padding-top:11px;padding-bottom:11px}
-.wip-dot{flex:none;width:9px;height:9px;border-radius:50%;background:var(--rose);box-shadow:0 0 0 4px #A24D3C30}
-.wip p{margin:0}.wip strong{font-weight:600}
-.wip .es{display:inline;font-size:1.1em;margin-left:6px;opacity:.85}
 
 /* Header */
 .site-head{background:var(--mantle);color:var(--stone);position:relative;z-index:5}
@@ -110,6 +105,18 @@ button{font:inherit;color:inherit;cursor:pointer}
 .intro-grid h3{font:600 28px/1.1 var(--serif);margin:0 0 10px}
 .intro-grid p{margin:0;font-size:15.5px;color:var(--muted)}
 .intro-grid .es{color:var(--ink);margin-top:6px;font-size:1.05em}
+.pilgrim-videos{margin-top:clamp(40px,5vw,64px);padding-top:clamp(28px,3vw,40px);border-top:1px solid var(--rule)}
+.pilgrim-videos h3{font:600 clamp(30px,3.4vw,40px)/1.05 var(--serif);margin:0}
+.pilgrim-videos h3 .es{font-size:.62em;margin-top:8px;color:var(--rose);opacity:1}
+.pilgrim-videos .lede{margin:12px 0 0;max-width:720px;color:var(--muted);font-size:16.5px}
+.pilgrim-videos .lede .es{color:var(--ink);margin-top:6px}
+.video-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:28px}
+.video-grid figure{margin:0}
+.video-frame{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:var(--mantle-3);box-shadow:0 10px 30px rgba(28,43,44,.14)}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-grid figcaption{margin-top:12px;font:600 17px/1.35 var(--sans);color:var(--ink)}
+.video-grid figcaption span{display:block;font-weight:400;font-size:15px;color:var(--muted);margin-top:2px}
+.video-grid figcaption a{color:var(--mantle);text-decoration:underline;text-underline-offset:3px}
 
 /* Route */
 .route{background:var(--stone)}
@@ -256,6 +263,7 @@ footer{background:var(--mantle-3);color:#DDE4DF;padding:80px 0 40px}
   .facts dd{font-size:24px}
   .section-head{grid-template-columns:1fr}
   .intro-grid{grid-template-columns:1fr}
+  .video-grid{grid-template-columns:1fr}
   .intro-grid article,.intro-grid article+article{padding:24px 0;border-left:0;border-top:1px solid var(--rule)}
   .intro-grid article:first-child{border-top:0}
   .day{grid-template-columns:1fr;padding:32px 0}
@@ -266,7 +274,6 @@ footer{background:var(--mantle-3);color:#DDE4DF;padding:80px 0 40px}
   .prep-grid{grid-template-columns:1fr}
   .facts{grid-template-columns:1fr;gap:16px}
   .facts div{border:0;margin:0;padding:0}
-  .wip .wrap{align-items:flex-start}.wip-dot{margin-top:6px}
   .meal{grid-template-columns:1fr}
   .map-badge{max-width:calc(100% - 28px)}
   .btn{width:100%;justify-content:center}
@@ -279,7 +286,6 @@ footer{background:var(--mantle-3);color:#DDE4DF;padding:80px 0 40px}
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
 @media print{
-  .wip{background:none;border:2px solid #000}
   .site-head nav,.cta-row,.map-actions,.aureole .rays{display:none}
   .hero,.schedule,footer,.meal,.hero-panel{background:#fff;color:#000}
   .hero h1,.schedule .section-head h2,.day-name,.events h4,.foot-title{color:#000}
@@ -290,13 +296,6 @@ footer{background:var(--mantle-3);color:#DDE4DF;padding:80px 0 40px}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content / Ir al contenido</a>
-
-<div class="wip" role="note">
-  <div class="wrap">
-    <span class="wip-dot" aria-hidden="true"></span>
-    <p><strong>Work in progress.</strong> Times, places and the pilgrimage route are still being finalized and may change. <span class="es" lang="es">Página en preparación: los horarios, lugares y la ruta aún no son definitivos.</span></p>
-  </div>
-</div>
 
 <header class="site-head">
   <div class="wrap">
@@ -406,6 +405,20 @@ footer{background:var(--mantle-3);color:#DDE4DF;padding:80px 0 40px}
       <article><h3>Begin in prayer</h3><p>Bilingual Mass and blessing at 7 AM at OLG Helotes. We depart together afterward.</p><span class="es" lang="es">Misa bilingüe y bendición a las 7 AM en OLG Helotes. Salimos juntos después.</span></article>
       <article><h3>Walk in faith</h3><p>About 16.3 miles along Riggs, Bandera, Zarzamora and Martin into the heart of the city, with eight stations along the way.</p><span class="es" lang="es">Unas 16.3 millas por Riggs, Bandera, Zarzamora y Martin hasta el corazón de la ciudad, con ocho estaciones en el camino.</span></article>
       <article><h3>Arrive at her Shrine</h3><p>The walk ends at her Shrine, 1321 El Paso Street, in downtown San Antonio.</p><span class="es" lang="es">La caminata termina en su Santuario, 1321 El Paso Street, en el centro de San Antonio.</span></article>
+    </div>
+    <div class="pilgrim-videos" aria-labelledby="videos-title">
+      <h3 id="videos-title">Meet Don Fidel<span class="es" lang="es">Conoce a Don Fidel</span></h3>
+      <p class="lede">Almost 40 years ago, Don Fidel Tobar and Nina de la Garza took the first steps of this pilgrimage. Hear how it began, in his own words.<span class="es" lang="es">Hace casi 40 años, Don Fidel Tobar y Nina de la Garza dieron los primeros pasos de esta peregrinación. Escucha cómo comenzó, en sus propias palabras.</span></p>
+      <div class="video-grid">
+        <figure>
+          <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/sGIKm8dFDhY?rel=0" title="Don Fidel's pilgrimage story (English)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+          <figcaption>English<span>Don Fidel's pilgrimage story · <a href="https://youtu.be/sGIKm8dFDhY" target="_blank" rel="noopener">Watch on YouTube</a></span></figcaption>
+        </figure>
+        <figure>
+          <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/dX-TQjhrJHY?rel=0" title="La peregrinación de Don Fidel (Español)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+          <figcaption lang="es">Español<span>La peregrinación de Don Fidel · <a href="https://youtu.be/dX-TQjhrJHY" target="_blank" rel="noopener">Ver en YouTube</a></span></figcaption>
+        </figure>
+      </div>
     </div>
   </div>
 </section>
@@ -542,7 +555,7 @@ footer{background:var(--mantle-3);color:#DDE4DF;padding:80px 0 40px}
         <a href="#main">Back to top</a>
       </div>
     </div>
-    <p class="fine">Work in progress: details are not final and may change. <span lang="es">Página en preparación: los detalles no son definitivos.</span> Map data © OpenStreetMap contributors. <a href="https://commons.wikimedia.org/wiki/File:Virgen_de_Guadalupe_1531.jpg">Guadalupe image: public domain</a>. Parish logo © Our Lady of Guadalupe Catholic Church, Helotes.</p>
+    <p class="fine">Map data © OpenStreetMap contributors. <a href="https://commons.wikimedia.org/wiki/File:Virgen_de_Guadalupe_1531.jpg">Guadalupe image: public domain</a>. Parish logo © Our Lady of Guadalupe Catholic Church, Helotes.</p>
   </div>
 </footer>
 
